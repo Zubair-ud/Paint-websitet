@@ -1,0 +1,31 @@
+
+> app@1.0.0 build
+> next build
+
+▲ Next.js 16.2.6 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.4s
+  Running TypeScript ...
+  Finished TypeScript in 5.3s ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/8) ...
+  Generating static pages using 3 workers (2/8)
+  Generating static pages using 3 workers (4/8)
+  Generating static pages using 3 workers (6/8)
+✓ Generating static pages using 3 workers (8/8) in 433ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /admin
+├ ○ /contact
+├ ○ /estimator
+├ ○ /projects
+├ ƒ /projects/[slug]
+└ ○ /sitemap.xml
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
