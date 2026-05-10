@@ -1,7 +1,9 @@
 import { projects } from "@/data/projects";
 
+export const dynamic = "force-static";
+
 export default async function sitemap() {
-  const baseUrl = "https://primecoatexpert.com";
+  const baseUrl = "https://zubair-ud.github.io/Paint-websitet";
 
   const projectUrls = projects.map((project) => ({
     url: `${baseUrl}/projects/${project.slug}`,

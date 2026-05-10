@@ -1,5 +1,11 @@
 import { projects } from "@/data/projects";
 import { motion } from "framer-motion";
+
+export async function generateStaticParams() {
+  return projects.map((project) => ({
+    slug: project.slug,
+  }));
+}
 import { Calendar, MapPin, Tag, Clock, Package, MessageSquare } from "lucide-react";
 import Link from "next/link";
 import ClientWrapper from "./ClientWrapper";
